@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WeatherWise</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header>
+        <h2>☀️ WeatherWise</h2>
+
+        <div class="toggle">
+            <button id="themeBtn">🌙 Dark Mode</button>
+            <button>°C</button>
+            <button>°F</button>
+        </div>
+    </header>
+
+    <!-- Search -->
+
+    <div class="search-box">
+
+        <input
+        type="text"
+        id="cityInput"
+        placeholder="Search city">
+
+        <button id="searchBtn">
+            <i class="fas fa-search"></i>
+        </button>
+
+        <button id="locationBtn">
+            📍 Use My Location
+        </button>
+
+        <button id="celsiusBtn">°C</button>
+<button id="fahrenheitBtn">°F</button>
+
+    </div>
+
+    <!-- Loader -->
+
+    <div id="loader" class="loader"></div>
+
+    <!-- Main Weather Card -->
+
+    <div class="weather-card">
+
+        <h1 id="city">Search a city</h1>
+
+        <h2 id="temp">--</h2>
+
+        <p id="description">Weather Details</p>
+
+        <img id="weatherIcon" alt="Weather Icon">
+
+    </div>
+
+    <!-- Weather Details -->
+
+    <div class="details-grid">
+
+        <div class="card">
+            <h3>💧 Humidity</h3>
+            <p id="humidity">--</p>
+        </div>
+
+        <div class="card">
+            <h3>🌬 Wind Speed</h3>
+            <p id="wind">--</p>
+        </div>
+
+        <div class="card">
+            <h3>🌡 Pressure</h3>
+            <p id="pressure">--</p>
+        </div>
+
+        <div class="card">
+            <h3>👀 Visibility</h3>
+            <p id="visibility">--</p>
+        </div>
+
+        <div class="card">
+            <h3>🥵 Feels Like</h3>
+            <p id="feelsLike">--</p>
+        </div>
+
+        <div class="card">
+            <h3>🌅 Sunrise</h3>
+            <p id="sunrise">--</p>
+        </div>
+
+        <div class="card">
+            <h3>🌇 Sunset</h3>
+            <p id="sunset">--</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Date</h3>
+            <p id="date">--</p>
+        </div>
+        <div class="card">
+    <h3>🕒 Current Time</h3>
+    <p id="liveTime">--</p>
+</div>
+
+    </div>
+
+    <!-- Forecast -->
+
+    <section class="forecast-section">
+
+        <h2>📅 5-Day Forecast</h2>
+
+        <div
+        id="forecastContainer"
+        class="forecast-container">
+        </div>
+
+    </section>
+    <section class="tips-section">
+
+<h2>💡 Weather Tips</h2>
+
+<div class="card">
+    <p id="weatherTip">
+        Search a city to get tips
+    </p>
+</div>
+
+</section>
+
+    <!-- AQI -->
+
+    <section class="aqi-section">
+
+        <h2>🌍 Air Quality Index</h2>
+
+        <div class="card">
+
+            <p id="aqiValue">--</p>
+
+            <p id="aqiText">Loading...</p>
+
+        </div>
+
+    </section>
+
+    <!-- Favorite Cities -->
+
+    <section class="favorites-section">
+
+        <h2>⭐ Favorite Cities</h2>
+
+        <div id="favoritesContainer"></div>
+
+    </section>
+
+    <!-- Recent Searches -->
+
+    <section class="recent-section">
+
+        <h2>🕒 Recent Searches</h2>
+
+        <div id="recentContainer"></div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            Developed by Riya Murchite ❤️
+        </p>
+
+        <p>
+            Powered by OpenWeather API
+        </p>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
